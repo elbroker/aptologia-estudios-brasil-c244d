@@ -1,4 +1,4 @@
-# Estudios de vivienda: Brasil (2727 estudios abiertos de Aptología)
+# Estudios de vivienda: Brasil (2728 estudios abiertos de Aptología)
 
 Estudios originales de [Aptología](https://www.aptologia.com) con datos abiertos (CC BY 4.0). Sitio: https://elbroker.github.io/aptologia-estudios-brasil-c244d/
 
@@ -1750,6 +1750,7 @@ Estudios originales de [Aptología](https://www.aptologia.com) con datos abierto
 | [Venta en Hortolândia (Brasil) vs Montevideo (Uruguay): Montevideo (Uruguay) es 2,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-c244d/comparar-venta-hortolandia-br-vs-montevideo-uy.html) | <https://www.aptologia.com/estudios/comparar-venta-hortolandia-br-vs-montevideo-uy> |
 | [Venta en Hortolândia (Brasil) vs Moreno (Argentina): Moreno (Argentina) es 2,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-c244d/comparar-venta-hortolandia-br-vs-moreno-ar.html) | <https://www.aptologia.com/estudios/comparar-venta-hortolandia-br-vs-moreno-ar> |
 | [Venta en Hortolândia (Brasil) vs New Westminster (Canadá): New Westminster (Canadá) es 8,0 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-c244d/comparar-venta-hortolandia-br-vs-new-westminster-ca.html) | <https://www.aptologia.com/estudios/comparar-venta-hortolandia-br-vs-new-westminster-ca> |
+| [Venta en Hortolândia (Brasil) vs Nîmes (Francia): Nîmes (Francia) es 3,9 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-c244d/comparar-venta-hortolandia-br-vs-nimes-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-hortolandia-br-vs-nimes-fr> |
 | [Venta en Hortolândia (Brasil) vs Olhão (Portugal): Olhão (Portugal) es 10,3 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-c244d/comparar-venta-hortolandia-br-vs-olhao-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-hortolandia-br-vs-olhao-pt> |
 | [Venta en Hortolândia (Brasil) vs Oliveira de Azeméis (Portugal): Oliveira de Azeméis (Portugal) es 4,7 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-c244d/comparar-venta-hortolandia-br-vs-oliveira-de-azemeis-pt.html) | <https://www.aptologia.com/estudios/comparar-venta-hortolandia-br-vs-oliveira-de-azemeis-pt> |
 | [Venta en Hortolândia (Brasil) vs Orléans (Francia): Orléans (Francia) es 3,5 veces más cara en dólares (diciembre de 2026)](https://elbroker.github.io/aptologia-estudios-brasil-c244d/comparar-venta-hortolandia-br-vs-orleans-fr.html) | <https://www.aptologia.com/estudios/comparar-venta-hortolandia-br-vs-orleans-fr> |
